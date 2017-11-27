@@ -2,7 +2,7 @@ The idea of a “smart city” is swiftly becoming a reality. This is due to the
 
 **What exactly is a Smart City?**
 
-The term “smart city” refers to the section of [https://tekslate.com/iot-training](IOT) that pertains to running our municipal and civic amenities, and infrastructure, from road and transport systems to power distribution and waste collection. Smart technology helps improve citizen access to democratic processes like elections, open data, and decision-making.
+The term “smart city” refers to the section of [IOT](https://tekslate.com/iot-training) that pertains to running our municipal and civic amenities, and infrastructure, from road and transport systems to power distribution and waste collection. Smart technology helps improve citizen access to democratic processes like elections, open data, and decision-making.
 Companies like IBM, Cisco, and AGT account for only a few of the corporations on the “Smart City” bandwagon, along with data-driven IoT systems in development, to enhance health conditions for the elderly, energy use, parking, waste management, transportation systems and even law enforcement.
 
 A series of sensors all over the city collect data from garbage bins, parking spaces, traffic lights, and personal property such as vehicles, smartphones, and wearables. These sensors transmit information to the system core and activate a reaction in some cases.
